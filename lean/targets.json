@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-022238-C8D0-HodgeConjecture",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "ba1dba32ecb605152582d34f916d10db2364a2e941956f10b22e7dd3f35dce2b",
+      "source": {
+        "revision": "2eaafb41e4e1ce04d2da7ea9e7425d7a1a6dae44",
+        "path": "README.md",
+        "sha256": "778f75c9afc3c81f06599a4278893bd32d8760693c695e170175a27e6f134deb",
+        "authors": [
+          "W. V. D. Hodge"
+        ],
+        "locator": "Deligne, The Hodge Conjecture, section 1, page 2, the paragraph labeled Hodge Conjecture. Reference 6 identifies Hodge's original ICM 1950 account.",
+        "prior_credit": "W. V. D. Hodge posed the conjecture and Pierre Deligne wrote the Clay statement. The hodge-computer/statement project formalized the ordinary conjecture and explained its equivalence to the cycle-class formulation."
+      },
+      "reading": {
+        "en": {
+          "statement": "Every such class $\\alpha$ is a finite rational linear combination of the cohomology classes of algebraic cycles of codimension $p$ in $X$. Equivalently, there is a Zariski-closed subset $Z\\subseteq X$ whose irreducible components have codimension at least $p$ in their components of $X$, such that the restriction of $\\alpha$ to $X^{\\mathrm{an}}\\setminus Z^{\\mathrm{an}}$ is zero. The Lean statement uses this restriction and expresses the hypothesis by membership of the complex image in $F^pH^{2p}(X^{\\mathrm{an}},\\mathbb{C})$.",
+          "title": "Hodge Conjecture",
+          "value": "A frozen formal target makes the rational coefficient comparison, Hodge filtration, codimension and restriction to the actual complement explicit for the full Clay conjecture."
+        },
+        "zh": {
+          "statement": "每个这样的类 $\\alpha$ 都是 $X$ 上余维为 $p$ 的代数循环的上同调类的有限有理线性组合。等价地，存在 Zariski 闭子集 $Z\\subseteq X$，其每个不可约分支在所在的 $X$ 的分支中的余维至少为 $p$，且 $\\alpha$ 在 $X^{\\mathrm{an}}\\setminus Z^{\\mathrm{an}}$ 上的限制为零。Lean 题面使用这个限制条件，并把假设写成复系数像属于 $F^pH^{2p}(X^{\\mathrm{an}},\\mathbb{C})$。",
+          "title": "霍奇猜想",
+          "value": "这个冻结题面明确写出完整克雷猜想中的有理系数比较、霍奇过滤、余维条件和对实际补集的限制。"
+        }
+      }
+    }
+  }
 }
